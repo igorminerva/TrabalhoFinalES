@@ -1,0 +1,6 @@
+pom.xml
+/target
+/test
+/src/main/resources
+database.properties
+logback.xml
